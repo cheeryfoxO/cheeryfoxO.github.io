@@ -1,0 +1,155 @@
+/* 全局重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 820px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 40px 50px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+    border-radius: 10px;
+}
+
+/* 头部 */
+header {
+    text-align: center;
+    margin-bottom: 35px;
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2.4em;
+    letter-spacing: 6px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.contact-info {
+    font-size: 0.95em;
+    color: #555;
+    margin: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.job-target {
+    font-size: 1em;
+    font-weight: 600;
+    color: #2c3e50;
+    background: #eef2f7;
+    display: inline-block;
+    padding: 5px 22px;
+    border-radius: 20px;
+    margin-top: 12px;
+}
+
+/* 各板块 */
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 1.3em;
+    color: #2c3e50;
+    border-left: 4px solid #3498db;
+    padding-left: 12px;
+    margin-bottom: 15px;
+}
+
+.item {
+    margin-bottom: 22px;
+}
+
+.item h3 {
+    font-size: 1.1em;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.date {
+    font-weight: normal;
+    font-size: 0.9em;
+    color: #777;
+    float: right;
+}
+
+.major {
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+/* 列表样式 */
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 6px;
+}
+
+ul li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #3498db;
+    font-weight: bold;
+}
+
+.skills li {
+    margin-bottom: 10px;
+}
+
+.self-eval {
+    background: #f8fafc;
+    padding: 16px;
+    border-radius: 6px;
+    border-left: 3px solid #3498db;
+}
+
+/* 手机适配 */
+@media (max-width: 600px) {
+    .container {
+        padding: 25px 20px;
+    }
+    header h1 {
+        font-size: 1.8em;
+    }
+    .contact-info {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .date {
+        float: none;
+        display: block;
+    }
+}
+
+/* 打印样式 */
+@media print {
+    body {
+        background: #fff;
+    }
+    .container {
+        box-shadow: none;
+        padding: 20px;
+    }
+}
